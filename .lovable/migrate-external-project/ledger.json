@@ -1,0 +1,76 @@
+{
+  "source": "https://github.com/faisalshalahi305-gif/project-72c0095c-c2b3-412e-bd43-b2811db08a57",
+  "source_commit": "5a786d62cccd29ce2cef51e78bed632cd6ad4678",
+  "capabilities": [
+    {
+      "capability": "application code, routes, design and behavior",
+      "source": "public GitHub repository",
+      "outcome": "migrated exactly, with the requested shared rule book-page viewer added to results",
+      "status": "verified",
+      "next_action": "none"
+    },
+    {
+      "capability": "database schema",
+      "source": "Drizzle migrations 0000-0002",
+      "outcome": "applied all three migrations byte-for-byte on this project's Lovable Cloud database",
+      "status": "verified",
+      "next_action": "none"
+    },
+    {
+      "capability": "bundled reference records",
+      "source": ".lovable/imports/chapter-one and migration seed data",
+      "outcome": "verified 187 approved rules, 187 question templates and ten exam configurations",
+      "status": "verified",
+      "next_action": "none"
+    },
+    {
+      "capability": "historical attempts and favorites",
+      "source": "not included in GitHub",
+      "outcome": "accepted empty starting history for each new private session",
+      "status": "accepted",
+      "next_action": "none"
+    },
+    {
+      "capability": "authentication identities and authorization",
+      "source": "application source",
+      "outcome": "preserved anonymous private sessions and owner-scoped access; enabled anonymous sessions on the new Cloud project",
+      "status": "verified",
+      "next_action": "none"
+    },
+    {
+      "capability": "book page images",
+      "source": "old project-scoped asset pointers and uploaded chapter-one PDF",
+      "outcome": "created and uploaded 48 new WebP assets for book pages 5-52 and replaced every old pointer",
+      "status": "verified",
+      "next_action": "none"
+    },
+    {
+      "capability": "external providers, public endpoints, callbacks, webhooks and schedules",
+      "source": "application source inspection",
+      "outcome": "no additional production provider or public endpoint detected",
+      "status": "verified",
+      "next_action": "none"
+    },
+    {
+      "capability": "secrets",
+      "source": "source .env excluded from inspection and copying",
+      "outcome": "uses only this project's managed Lovable Cloud configuration",
+      "status": "verified",
+      "next_action": "none"
+    },
+    {
+      "capability": "verification",
+      "source": "existing tests, focused tests and browser flows",
+      "outcome": "82 tests passed; all 48 image URLs passed; start-review-answer-results and zoom passed without browser errors",
+      "status": "verified",
+      "next_action": "none"
+    },
+    {
+      "capability": "cutover and publishing",
+      "source": "user instruction",
+      "outcome": "kept unpublished",
+      "status": "accepted",
+      "next_action": "do not publish"
+    }
+  ]
+}

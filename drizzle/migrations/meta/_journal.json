@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798108860172,
+      "tag": "0000_restore_training_source_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798108873887,
+      "tag": "0001_training_insights_and_question_time",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798108881591,
+      "tag": "0002_private_practice_duplicate_check",
+      "breakpoints": true
+    }
+  ]
+}

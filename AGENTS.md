@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Preserve the imported TanStack Start training app and its book-rule templates; source provenance is GitHub commit 45861d5.
+- Persist private training data in Lovable Cloud with the existing anonymous authenticated session and owner-scoped RLS, so no old project connection remains.
+- Keep question timing calculations client-safe and cumulative; database progress writes use the atomic source function to avoid overwriting other answers.
+- Keep pre-quiz book review client-session loaded and separate from the quiz clock; original book pages are asset pointers keyed by source page, not platform rule number, because several training concepts share a printed rule.
