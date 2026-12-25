@@ -1,4 +1,5 @@
 import type { Question, Rule } from './model';
+import { questionNumberRanges } from './question-number-ranges';
 const pick = (min:number,max:number) => Math.floor(Math.random()*(max-min+1))+min;
 const rounded=(n:number)=> Math.round(n*1e8)/1e8;
 export function calculate(expression:string):number {
@@ -34,13 +35,13 @@ export function calculate(expression:string):number {
 }
 function documentedTemplate(rule:Rule){
  const t=rule.template;if(!t)throw new Error('قالب غير متاح');
- const variables:Record<string,number>={};for(const [key,range] of Object.entries(t.variables))variables[key]=pick(range.min,range.max);
+ const variables:Record<string,number>={};for(const [key,range] of Object.entries(questionNumberRanges(rule)))variables[key]=pick(range.min,range.max);
  const substitute=(value:string)=>value.replace(/\{([a-z]+)\}/g,(_,key:string)=>{const n=variables[key];if(n===undefined)throw new Error('متغير غير موثق');return String(n);});
  const render=(value:string)=>substitute(value).replace(/\{\{([^{}]+)\}\}/g,(_,expr:string)=>String(calculate(expr)));
  return {expression:render(t.expression),text:render(t.text),steps:render(t.steps)};
 }
 function template(kind:Rule['kind']) {
- const a=pick(2,18),b=pick(2,12),n=pick(3,15),x=pick(2,7),y=pick(2,5);
+ const a=pick(2,9),b=pick(2,9),n=pick(3,12),x=pick(2,4),y=pick(2,3);
  let expression='',text='',steps='';
  switch(kind){
  case 'signs': {const c=-a,d=pick(0,1)?b:-b;expression=`(${c})+(${d})`;text=`أوجد قيمة: (${c}) + (${d})`;steps='إذا اتفقت الإشارتان نجمع ونحافظ على الإشارة، وإذا اختلفتا نطرح ونضع إشارة العدد الأكبر قيمة مطلقة.';break;}
